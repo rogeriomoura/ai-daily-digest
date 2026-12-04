@@ -2,10 +2,11 @@
 
 A short, automated roundup of AI news — new model releases, notable open-source projects, and other significant news — generated every morning by a scheduled Claude Code cloud routine. See `.claude/skills/ai-news-digest/SKILL.md` for how it's produced.
 
-**Latest:** [2026-12-03](digests/2026-12-03.md)
+**Latest:** [2026-12-04](digests/2026-12-04.md)
 
 ## Archive
 
+- [2026-12-04](digests/2026-12-04.md)
 - [2026-12-03](digests/2026-12-03.md)
 - [2026-12-02](digests/2026-12-02.md)
 - [2026-12-01](digests/2026-12-01.md)
